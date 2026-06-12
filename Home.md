@@ -575,5 +575,5 @@ These audio samples were collected from equipment within campus facilities and u
 ## Repository
 
 ```text
-https://github.com/UNH-TCOE-ECECS/EquipSense
+https://github.com/sadikshachitrakar/EquipSense.git
 ```
