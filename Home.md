@@ -566,12 +566,6 @@ These audio samples were collected from equipment within campus facilities and u
 - Work order systems
 - Technician assignment workflows
 
-## Team
-
-* Sadiksha Chitrakar
-* Nischal Subedi
-* Kalam Uddin
-
 ## Repository
 
 ```text
